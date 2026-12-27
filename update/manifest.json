@@ -1,7 +1,7 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "min_app": "0.2.0",
-  "size": 11586256,
-  "sha256": "bffc3ea10155fd716dc218756fbfee10a6bee40b726aecef1e60082623ab5bf1",
-  "notes": "뽀야 여러 마리 (뽀야마다 섬이 따로) · 게임 안 메뉴의 \u0027첫 화면\u0027"
+  "size": 11593264,
+  "sha256": "f65db2b8ea6f930845274262b32b3690393b2dfb9e9b8cafb0c00ee9fefadbe6",
+  "notes": "닿는 자리의 그늘 (돌 · 나무 · 놓인 것 둘레의 땅과 풀이 어둡다)"
 }
